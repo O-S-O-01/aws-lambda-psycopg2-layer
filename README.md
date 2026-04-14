@@ -1,2 +1,8 @@
-# aws-lambda-psycopg2-layer
-Reusable AWS Lambda layer for psycopg2 PostgreSQL driver
+# AWS Lambda Psycopg2 Layer
+
+This repository builds a reusable AWS Lambda layer for PostgreSQL connectivity using psycopg2.
+
+## Build
+
+```bash
+./build.sh
